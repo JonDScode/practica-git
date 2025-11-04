@@ -1,1 +1,1 @@
-"# Pr†ctica Git" 
+# Pr√°ctica Git
